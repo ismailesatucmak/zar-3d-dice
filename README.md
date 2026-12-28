@@ -47,4 +47,8 @@ Geniş ekranda masa solda, kontroller sağda. Kısayollar:
 
 Tasarım: `docs/superpowers/specs/`, fazların planları: `docs/superpowers/plans/`.
 
+## Lisans
+
+Bu proje [MIT](LICENSE) lisansıyla paylaşılmıştır. Zemin dokuları CC0 lisanslıdır, ayrıntılar [LICENSES.md](public/textures/LICENSES.md) dosyasındadır.
+
 **Geliştirici:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
