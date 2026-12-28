@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Zar</string>
+    <string name="title_activity_main">Zar</string>
+    <string name="package_name">com.zar.dnd</string>
+    <string name="custom_url_scheme">com.zar.dnd</string>
+</resources>

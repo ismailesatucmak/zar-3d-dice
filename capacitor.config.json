@@ -1,0 +1,8 @@
+{
+  "appId": "com.zar.dnd",
+  "appName": "Zar",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#14100d"
+  }
+}
